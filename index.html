@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нотатки з Markdown</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="notes-app">
+        <aside class="notes-list">
+            <h2>Нотатки</h2>
+            
+            <button id="themeToggle" style="width:100%;margin-top:8px;">🌙 Темна тема</button>
+            
+            <input id="searchNotes" type="text" placeholder="Пошук..." />
+            <ul id="notes"></ul>
+            <button id="addNote">+ Додати нотатку</button>
+            <button id="exportAll">Експортувати всі</button>
+            <button id="clearAll">Очистити все</button>
+        </aside>
+        <main class="editor-area">
+            <input id="noteTitle" type="text" placeholder="Заголовок нотатки">
+            <textarea id="noteContent" placeholder="Введіть текст з markdown..."></textarea>
+            <div class="note-options">
+                <label>Колір:
+                    <input type="color" id="noteColor" value="#fff8b0">
+                </label>
+                <label>Теги:
+                    <input type="text" id="noteTags" placeholder="#тег1, #тег2">
+                </label>
+                <label>Шрифт:
+                    <select id="fontFamily">
+                        <option value="'Segoe UI', Arial, sans-serif">Стандартний</option>
+                        <option value="Georgia, serif">Georgia</option>
+                        <option value="Courier New, monospace">Courier New</option>
+                        <option value="Tahoma, Geneva, sans-serif">Tahoma</option>
+                        <option value="Verdana, Geneva, sans-serif">Verdana</option>
+                        <option value="'Comic Sans MS', cursive, sans-serif">Comic Sans MS</option>
+                        <option value="'Trebuchet MS', Helvetica, sans-serif">Trebuchet MS</option>
+                        <option value="'Lucida Console', Monaco, monospace">Lucida Console</option>
+                        <option value="'Arial Black', Gadget, sans-serif">Arial Black</option>
+                        <option value="Impact, Charcoal, sans-serif">Impact</option>
+                        <option value="'Times New Roman', Times, serif">Times New Roman</option>
+                    </select>
+                </label>
+                <label>Розмір:
+                    <select id="fontSize">
+                        <option value="16px">16</option>
+                        <option value="18px">18</option>
+                        <option value="20px">20</option>
+                        <option value="24px">24</option>
+                        <option value="28px">28</option>
+                    </select>
+                </label>
+                <button id="boldToggle"><b>B</b></button>
+                <button id="saveNote">Зберегти</button>
+                <button id="copyNote">Копіювати</button>
+                <button id="starNote">☆ Важливо</button>
+                <span id="noteDate" class="note-date"></span>
+            </div>
+            <div id="preview" class="markdown-preview"></div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
